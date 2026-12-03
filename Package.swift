@@ -49,7 +49,7 @@ let package = Package(
       name: "PangleAdapter",
       url:
         "https://dl.google.com/googleadmobadssdk/mediation/ios/pangle/PangleAdapter-8.4.0.9.0.zip",
-      checksum: "80ee654feecc98d0c80c7202e78ea8346fbc3b5ee3b993dfd5e775acbffd1b2f"
+      checksum: "e962908f4b054790d2e3a1bfd132b34dfb00ed0934924c8058987d7ddffeb913"
     ),
   ]
 )
